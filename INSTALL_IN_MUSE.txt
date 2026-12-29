@@ -1,0 +1,101 @@
+INSTALACIÓN DE X READER LOCAL EN MUSE
+
+Este documento describe cómo instalar la skill cuando llegue esa etapa.
+Todavía no está instalada: no ejecutar la instalación sin autorización.
+
+ESTRUCTURA COMPLETA DEL PROYECTO
+
+  x-reader-local/
+    SKILL.md
+    README.md
+    INSTALL_IN_MUSE.txt
+    LICENSE
+    scripts/
+      __init__.py
+      read_post.py        publicación individual (FxEmbed + fallback oEmbed)
+      read_thread.py      hilo del autor (cadena verificada)
+      read_replies.py     respuestas y conversación
+      xreader.py          parser local de HTML guardado manualmente
+    tests/
+      test_parser.py
+      test_read_post.py
+      test_read_thread.py
+      test_read_replies.py
+    fixtures/
+      example_saved_page.html
+      fxembed_real_post_shape.json
+      fxembed_thread_shape.json
+      fxembed_conversation_synthetic.json
+      x_oembed_real_response.json
+
+Los archivos que Muse debe poder ejecutar son los cuatro scripts de
+scripts/. Las pruebas y fixtures son para verificación offline; no se
+necesitan para leer contenido, pero deben conservarse para poder correr
+la suite.
+
+INSTALACIÓN (CUANDO SE AUTORICE)
+
+1. Copiá la carpeta `x-reader-local` completa, con la estructura de
+   arriba, a la carpeta de skills personalizada que use tu instalación
+   de Muse.
+2. Asegurate de que Muse pueda ejecutar Python 3.10+ en su entorno
+   local. Solo se usa la biblioteca estándar; no hay dependencias que
+   instalar.
+3. Desde la carpeta x-reader-local, ejecutá la suite offline:
+   python3 -m unittest discover -s tests -v
+   Resultado esperado: 119 pruebas aprobadas, sin consultas de red.
+4. Prueba funcional sin red:
+   python3 scripts/xreader.py fixtures/example_saved_page.html --format markdown
+5. Reiniciá o recargá las skills de Muse según el método disponible en
+   tu instalación.
+
+CÓMO SE INVOCAN LOS LECTORES
+
+Desde la raíz de la skill, con URL de X/Twitter o ID numérico:
+
+  python3 scripts/read_post.py 'https://x.com/usuario/status/1234567890' --json
+  python3 scripts/read_thread.py 'https://x.com/usuario/status/1234567890' --json
+  python3 scripts/read_replies.py 'https://x.com/usuario/status/1234567890' --json
+  python3 scripts/xreader.py /ruta/al/archivo-guardado.html --format json
+
+- --json (los tres lectores): JSON completo. Sin --json, texto humano.
+- --timeout SEGUNDOS (los tres lectores, por defecto 15).
+- --lang IDIOMA: solo read_post.py.
+- La referencia debe ser un ID numérico o una URL exacta
+  https://x.com/{usuario}/status/{id} en un host permitido, sin
+  segmentos adicionales; referencias inválidas se rechazan.
+- xreader.py: --format {json,markdown}, --url URL (metadato, no visita
+  la URL) y --output RUTA. Es la única salida Markdown del proyecto.
+
+RESTRICCIONES Y LIMITACIONES
+
+- Solo lectura, sin API keys ni autenticación.
+- Sin cookies, sesiones, tokens ni acceso al navegador o a archivos
+  personales. El único archivo procesado es el HTML que el usuario
+  aporta al parser local.
+- Sin mecanismos de evasión y sin garantía de acceso ilimitado a X.
+- Transporte sin redirecciones (un 3xx es error explícito) y sin
+  reintentos. Sin paginación implementada: los cursores se conservan
+  opacos y la completitud de hilo y conversación es "unknown".
+- El fallback oEmbed de read_post.py es parcial: texto posiblemente
+  truncado, sin fecha, métricas ni medios.
+- integrity: complete en el hilo solo describe el procesamiento de lo
+  recibido; no demuestra que el proveedor haya entregado todo el hilo.
+- Si falta identidad de autor verificable, la clasificación de una
+  respuesta a la raíz queda unresolved con advertencia.
+- El cursor opaco completo solo aparece en la salida --json; la salida
+  humana solo indica cursor_present. Es un dato no interpretable.
+- Las fixtures sintéticas están identificadas dentro de sus archivos
+  (clave _fixture o comentario); las reales no llevan esa marca.
+
+PRUEBA DE ACEPTACIÓN
+
+- Muse reconoce la skill `x-reader-local`.
+- La suite offline pasa completa: 119 pruebas aprobadas.
+- El parser devuelve dos posts en el fixture HTML de ejemplo.
+- Ante una URL o ID de una publicación, Muse ejecuta el lector puntual
+  que corresponda según SKILL.md (publicación, hilo o conversación);
+  no descarga páginas HTML de X ni pide HTML guardado para eso. El HTML
+  guardado manualmente solo se usa con el parser local.
+- Un resultado parcial o de completitud desconocida se informa como tal.
+- No se guardan ni imprimen cookies, tokens, sesiones o credenciales.

@@ -1,0 +1,21 @@
+<!-- Fixture sintético de ejemplo para el parser local; no es una página real de X. -->
+<!doctype html>
+<html><head>
+<meta property="og:title" content="Ejemplo de página de X">
+<meta property="og:url" content="https://x.com/example/status/1900000000000000001">
+<meta property="og:description" content="Metadatos de prueba">
+</head><body>
+<article data-testid="tweet">
+  <div data-testid="User-Name"><span>Cuenta de prueba</span><span>@example</span><span>·</span><time datetime="2026-12-29T12:00:00.000Z">1m</time></div>
+  <a href="/example/status/1900000000000000001"><time datetime="2026-12-29T12:00:00.000Z">1m</time></a>
+  <div data-testid="tweetText">Publicación de prueba con <span>texto visible</span> y una referencia.</div>
+  <a href="https://example.org/article">Enlace externo</a>
+  <img src="https://pbs.twimg.com/media/example.jpg" alt="Imagen de prueba">
+  <div aria-label="12 Me gusta"></div>
+</article>
+<article data-testid="tweet">
+  <div data-testid="User-Name"><span>Otra cuenta</span><span>@other</span></div>
+  <a href="/other/status/1900000000000000002"><time datetime="2026-12-28T08:30:00.000Z">1d</time></a>
+  <div data-testid="tweetText">Segunda publicación de prueba.</div>
+</article>
+</body></html>

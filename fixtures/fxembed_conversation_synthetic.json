@@ -1,0 +1,453 @@
+{
+  "_fixture": {
+    "synthetic": true,
+    "description": "Fixture SINTÉTICO creado para pruebas offline de read_replies. No es una respuesta real de FxEmbed: IDs, autores, textos y cursor son inventados. Solo imita la forma verificada de /2/conversation/{id}."
+  },
+  "code": 200,
+  "author": {
+    "id": "1000000000000000001",
+    "name": "Autor Original",
+    "screen_name": "autor_original",
+    "avatar_url": "https://pbs.twimg.com/avatar-autor.jpg",
+    "type": "profile"
+  },
+  "status": {
+    "type": "status",
+    "id": "2000000000000000001",
+    "url": "https://x.com/autor_original/status/2000000000000000001",
+    "text": "Publicación raíz sintética del fixture",
+    "created_at": "Tue Dec 29 12:00:00 +0000 2026",
+    "created_timestamp": 1798545600,
+    "lang": "es",
+    "replying_to": null,
+    "likes": 10,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 2,
+    "views": 1000,
+    "bookmarks": 3,
+    "author": {
+      "id": "1000000000000000001",
+      "name": "Autor Original",
+      "screen_name": "autor_original",
+      "avatar_url": "https://pbs.twimg.com/avatar-autor.jpg",
+      "type": "profile"
+    },
+    "media": {
+      "photos": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/raiz.jpg",
+          "width": 800,
+          "height": 600,
+          "altText": "Imagen raíz sintética"
+        }
+      ],
+      "videos": []
+    },
+    "quote": {
+      "type": "status",
+      "id": "2000000000000000099",
+      "url": "https://x.com/tercero_9/status/2000000000000000099",
+      "text": "Publicación citada sintética",
+      "author": {
+        "id": "1000000000000000009",
+        "name": "Tercero 9",
+        "screen_name": "tercero_9",
+        "avatar_url": "https://pbs.twimg.com/avatar-9.jpg",
+        "type": "profile"
+      }
+    }
+  },
+  "thread": [
+    {
+      "type": "status",
+      "id": "2000000000000000001",
+      "url": "https://x.com/autor_original/status/2000000000000000001",
+      "text": "Publicación raíz sintética del fixture",
+      "created_at": "Tue Dec 29 12:00:00 +0000 2026",
+      "created_timestamp": 1798545600,
+      "lang": "es",
+      "replying_to": null,
+      "likes": 10,
+      "reposts": 1,
+      "quotes": 0,
+      "replies": 2,
+      "views": 1000,
+      "bookmarks": 3,
+      "author": {
+        "id": "1000000000000000001",
+        "name": "Autor Original",
+        "screen_name": "autor_original",
+        "avatar_url": "https://pbs.twimg.com/avatar-autor.jpg",
+        "type": "profile"
+      },
+      "media": {
+        "photos": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/raiz.jpg",
+            "width": 800,
+            "height": 600,
+            "altText": "Imagen raíz sintética"
+          }
+        ],
+        "videos": []
+      },
+      "quote": {
+        "type": "status",
+        "id": "2000000000000000099",
+        "url": "https://x.com/tercero_9/status/2000000000000000099",
+        "text": "Publicación citada sintética",
+        "author": {
+          "id": "1000000000000000009",
+          "name": "Tercero 9",
+          "screen_name": "tercero_9",
+          "avatar_url": "https://pbs.twimg.com/avatar-9.jpg",
+          "type": "profile"
+        }
+      }
+    }
+  ],
+  "replies": [
+    {
+      "type": "status",
+      "id": "2000000000000000002",
+      "url": "https://x.com/tercero_2/status/2000000000000000002",
+      "text": "Respuesta directa de un tercero",
+      "created_at": "Tue Dec 29 12:01:00 +0000 2026",
+      "created_timestamp": 1798545660,
+      "lang": "es",
+      "replying_to": {
+        "screen_name": "autor_original",
+        "status": "2000000000000000001",
+        "url": "https://x.com/autor_original/status/2000000000000000001",
+        "profile_url": "https://x.com/autor_original"
+      },
+      "likes": 11,
+      "reposts": 1,
+      "quotes": 0,
+      "replies": 2,
+      "views": 1001,
+      "bookmarks": 3,
+      "author": {
+        "id": "1000000000000000002",
+        "name": "Tercero 2",
+        "screen_name": "tercero_2",
+        "avatar_url": "https://pbs.twimg.com/avatar-2.jpg",
+        "type": "profile"
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      }
+    },
+    {
+      "type": "status",
+      "id": "2000000000000000003",
+      "url": "https://x.com/autor_original/status/2000000000000000003",
+      "text": "Primera continuación del hilo del autor",
+      "created_at": "Tue Dec 29 12:02:00 +0000 2026",
+      "created_timestamp": 1798545720,
+      "lang": "es",
+      "replying_to": {
+        "screen_name": "autor_original",
+        "status": "2000000000000000001",
+        "url": "https://x.com/autor_original/status/2000000000000000001",
+        "profile_url": "https://x.com/autor_original"
+      },
+      "likes": 12,
+      "reposts": 1,
+      "quotes": 0,
+      "replies": 2,
+      "views": 1002,
+      "bookmarks": 3,
+      "author": {
+        "id": "1000000000000000001",
+        "name": "Autor Original",
+        "screen_name": "autor_original",
+        "avatar_url": "https://pbs.twimg.com/avatar-autor.jpg",
+        "type": "profile"
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      }
+    },
+    {
+      "type": "status",
+      "id": "2000000000000000004",
+      "url": "https://x.com/autor_original/status/2000000000000000004",
+      "text": "Segunda continuación del hilo del autor",
+      "created_at": "Tue Dec 29 12:03:00 +0000 2026",
+      "created_timestamp": 1798545780,
+      "lang": "es",
+      "replying_to": {
+        "screen_name": "autor_original",
+        "status": "2000000000000000003",
+        "url": "https://x.com/autor_original/status/2000000000000000003",
+        "profile_url": "https://x.com/autor_original"
+      },
+      "likes": 13,
+      "reposts": 1,
+      "quotes": 0,
+      "replies": 2,
+      "views": 1003,
+      "bookmarks": 3,
+      "author": {
+        "id": "1000000000000000001",
+        "name": "Autor Original",
+        "screen_name": "autor_original",
+        "avatar_url": "https://pbs.twimg.com/avatar-autor.jpg",
+        "type": "profile"
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      }
+    },
+    {
+      "type": "status",
+      "id": "2000000000000000005",
+      "url": "https://x.com/tercero_3/status/2000000000000000005",
+      "text": "Respuesta de un tercero a una continuación",
+      "created_at": "Tue Dec 29 12:04:00 +0000 2026",
+      "created_timestamp": 1798545840,
+      "lang": "es",
+      "replying_to": {
+        "screen_name": "autor_original",
+        "status": "2000000000000000004",
+        "url": "https://x.com/autor_original/status/2000000000000000004",
+        "profile_url": "https://x.com/autor_original"
+      },
+      "likes": 14,
+      "reposts": 1,
+      "quotes": 0,
+      "replies": 2,
+      "views": 1004,
+      "bookmarks": 3,
+      "author": {
+        "id": "1000000000000000003",
+        "name": "Tercero 3",
+        "screen_name": "tercero_3",
+        "avatar_url": "https://pbs.twimg.com/avatar-3.jpg",
+        "type": "profile"
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      }
+    },
+    {
+      "type": "status",
+      "id": "2000000000000000006",
+      "url": "https://x.com/autor_original/status/2000000000000000006",
+      "text": "Respuesta del autor a un tercero, no es continuación",
+      "created_at": "Tue Dec 29 12:05:00 +0000 2026",
+      "created_timestamp": 1798545900,
+      "lang": "es",
+      "replying_to": {
+        "screen_name": "tercero_2",
+        "status": "2000000000000000002",
+        "url": "https://x.com/tercero_2/status/2000000000000000002",
+        "profile_url": "https://x.com/tercero_2"
+      },
+      "likes": 15,
+      "reposts": 1,
+      "quotes": 0,
+      "replies": 2,
+      "views": 1005,
+      "bookmarks": 3,
+      "author": {
+        "id": "1000000000000000001",
+        "name": "Autor Original",
+        "screen_name": "autor_original",
+        "avatar_url": "https://pbs.twimg.com/avatar-autor.jpg",
+        "type": "profile"
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      }
+    },
+    {
+      "type": "status",
+      "id": "2000000000000000007",
+      "url": "https://x.com/tercero_2/status/2000000000000000007",
+      "text": "Sub-conversación nivel dos",
+      "created_at": "Tue Dec 29 12:06:00 +0000 2026",
+      "created_timestamp": 1798545960,
+      "lang": "es",
+      "replying_to": {
+        "screen_name": "autor_original",
+        "status": "2000000000000000006",
+        "url": "https://x.com/autor_original/status/2000000000000000006",
+        "profile_url": "https://x.com/autor_original"
+      },
+      "likes": 16,
+      "reposts": 1,
+      "quotes": 0,
+      "replies": 2,
+      "views": 1006,
+      "bookmarks": 3,
+      "author": {
+        "id": "1000000000000000002",
+        "name": "Tercero 2",
+        "screen_name": "tercero_2",
+        "avatar_url": "https://pbs.twimg.com/avatar-2.jpg",
+        "type": "profile"
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      }
+    },
+    {
+      "type": "status",
+      "id": "2000000000000000008",
+      "url": "https://x.com/tercero_4/status/2000000000000000008",
+      "text": "Sub-conversación nivel tres",
+      "created_at": "Tue Dec 29 12:07:00 +0000 2026",
+      "created_timestamp": 1798546020,
+      "lang": "es",
+      "replying_to": {
+        "screen_name": "tercero_2",
+        "status": "2000000000000000007",
+        "url": "https://x.com/tercero_2/status/2000000000000000007",
+        "profile_url": "https://x.com/tercero_2"
+      },
+      "likes": 17,
+      "reposts": 1,
+      "quotes": 0,
+      "replies": 2,
+      "views": 1007,
+      "bookmarks": 3,
+      "author": {
+        "id": "1000000000000000004",
+        "name": "Tercero 4",
+        "screen_name": "tercero_4",
+        "avatar_url": "https://pbs.twimg.com/avatar-4.jpg",
+        "type": "profile"
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      }
+    },
+    {
+      "type": "status",
+      "id": "2000000000000000009",
+      "url": "https://x.com/tercero_5/status/2000000000000000009",
+      "text": "Respuesta cuyo padre no aparece en la respuesta",
+      "created_at": "Tue Dec 29 12:08:00 +0000 2026",
+      "created_timestamp": 1798546080,
+      "lang": "es",
+      "replying_to": {
+        "screen_name": "cuenta_ausente",
+        "status": "2999999999999999999",
+        "url": "https://x.com/cuenta_ausente/status/2999999999999999999",
+        "profile_url": "https://x.com/cuenta_ausente"
+      },
+      "likes": 18,
+      "reposts": 1,
+      "quotes": 0,
+      "replies": 2,
+      "views": 1008,
+      "bookmarks": 3,
+      "author": {
+        "id": "1000000000000000005",
+        "name": "Tercero 5",
+        "screen_name": "tercero_5",
+        "avatar_url": "https://pbs.twimg.com/avatar-5.jpg",
+        "type": "profile"
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      }
+    },
+    {
+      "type": "status",
+      "id": "2000000000000000001",
+      "url": "https://x.com/autor_original/status/2000000000000000001",
+      "text": "Publicación raíz sintética del fixture",
+      "created_at": "Tue Dec 29 12:00:00 +0000 2026",
+      "created_timestamp": 1798545600,
+      "lang": "es",
+      "replying_to": null,
+      "likes": 10,
+      "reposts": 1,
+      "quotes": 0,
+      "replies": 2,
+      "views": 1000,
+      "bookmarks": 3,
+      "author": {
+        "id": "1000000000000000001",
+        "name": "Autor Original",
+        "screen_name": "autor_original",
+        "avatar_url": "https://pbs.twimg.com/avatar-autor.jpg",
+        "type": "profile"
+      },
+      "media": {
+        "photos": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/raiz.jpg",
+            "width": 800,
+            "height": 600,
+            "altText": "Imagen raíz sintética"
+          }
+        ],
+        "videos": []
+      },
+      "quote": {
+        "type": "status",
+        "id": "2000000000000000099",
+        "url": "https://x.com/tercero_9/status/2000000000000000099",
+        "text": "Publicación citada sintética",
+        "author": {
+          "id": "1000000000000000009",
+          "name": "Tercero 9",
+          "screen_name": "tercero_9",
+          "avatar_url": "https://pbs.twimg.com/avatar-9.jpg",
+          "type": "profile"
+        }
+      }
+    },
+    {
+      "type": "status",
+      "id": "2000000000000000002",
+      "url": "https://x.com/tercero_2/status/2000000000000000002",
+      "text": "Respuesta directa de un tercero",
+      "created_at": "Tue Dec 29 12:01:00 +0000 2026",
+      "created_timestamp": 1798545660,
+      "lang": "es",
+      "replying_to": {
+        "screen_name": "autor_original",
+        "status": "2000000000000000001",
+        "url": "https://x.com/autor_original/status/2000000000000000001",
+        "profile_url": "https://x.com/autor_original"
+      },
+      "likes": 11,
+      "reposts": 1,
+      "quotes": 0,
+      "replies": 2,
+      "views": 1001,
+      "bookmarks": 3,
+      "author": {
+        "id": "1000000000000000002",
+        "name": "Tercero 2",
+        "screen_name": "tercero_2",
+        "avatar_url": "https://pbs.twimg.com/avatar-2.jpg",
+        "type": "profile"
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      }
+    }
+  ],
+  "cursor": {
+    "bottom": "CURSOR_SINTETICO_NO_REAL"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "code": 200,
+  "status": {
+    "type": "status",
+    "id": "2137730328710295827",
+    "url": "https://x.com/HadiATG666/status/2137730328710295827",
+    "text": "卧槽，有人给 Muse 做了个电脑桌面，文件、编辑器、终端全搬进空间里了🤯\n\nMuse OS，12 月 27 日刚开源的社区玩法：打开就是一个桌面，窗口能拖、图标能点，跟真电脑一个样。\n\n说清它是什么：不是真操作系统，终端跑不了程序，文件是你传进空间的，不是 Muse 云电脑里的真文件。图个好玩加当私人文件柜，社区项目非官方。\n\n懒人用法：链接丢给你的 Muse，让它读 BUILD.md 照着建一个，你只管验收👇\nhttps://github.com/fuzionix/muse-os",
+    "created_at": "Tue Dec 29 02:00:02 +0000 2026",
+    "created_timestamp": 1798509602,
+    "author": {
+      "screen_name": "HadiATG666",
+      "name": "黑人牙膏",
+      "id": "1967222194322464768",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2103750127634595840/VY8Uo2Cw_200x200.jpg"
+    },
+    "likes": 276,
+    "reposts": 30,
+    "quotes": 2,
+    "replies": 17,
+    "bookmarks": 316,
+    "views": 29298,
+    "media": {
+      "photos": [],
+      "videos": [
+        {
+          "url": "https://video.twimg.com/amplify_video/2137630837126598656/vid/avc1/1280x732/kgW7k0w0MiPNDVPA.mp4?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137630837126598656/img/Z_jLW5xb7O3fBH1U.jpg",
+          "duration": 31.6,
+          "width": 1280,
+          "height": 732,
+          "format": "video/mp4"
+        }
+      ]
+    }
+  }
+}

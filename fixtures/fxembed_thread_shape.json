@@ -1,0 +1,131 @@
+{
+  "_fixture": {
+    "type": "synthetic",
+    "synthetic": true,
+    "description": "Fixture SINTÉTICO para pruebas offline de read_thread. La estructura y la publicación raíz toman como referencia una respuesta real de FxEmbed, pero las continuaciones fueron construidas para pruebas: no es una respuesta real completa del proveedor."
+  },
+  "author": {
+    "avatar_url": "https://pbs.twimg.com/profile_images/2103750127634595840/VY8Uo2Cw_200x200.jpg",
+    "id": "1967222194322464768",
+    "name": "黑人牙膏",
+    "screen_name": "HadiATG666",
+    "type": "profile"
+  },
+  "code": 200,
+  "status": {
+    "author": {
+      "avatar_url": "https://pbs.twimg.com/profile_images/2103750127634595840/VY8Uo2Cw_200x200.jpg",
+      "id": "1967222194322464768",
+      "name": "黑人牙膏",
+      "screen_name": "HadiATG666",
+      "type": "profile"
+    },
+    "bookmarks": 327,
+    "created_at": "Tue Dec 29 02:00:02 +0000 2026",
+    "created_timestamp": 1798509602,
+    "id": "2137730328710295827",
+    "lang": "es",
+    "likes": 280,
+    "media": {
+      "photos": [],
+      "videos": []
+    },
+    "quotes": 2,
+    "replies": 17,
+    "replying_to": null,
+    "reposts": 30,
+    "text": "Primera publicación del hilo de prueba https://example.org/hilo",
+    "type": "status",
+    "url": "https://x.com/HadiATG666/status/2137730328710295827",
+    "views": 29841
+  },
+  "thread": [
+    {
+      "author": {
+        "avatar_url": "https://pbs.twimg.com/profile_images/2103750127634595840/VY8Uo2Cw_200x200.jpg",
+        "id": "1967222194322464768",
+        "name": "黑人牙膏",
+        "screen_name": "HadiATG666",
+        "type": "profile"
+      },
+      "bookmarks": 327,
+      "created_at": "Tue Dec 29 02:00:02 +0000 2026",
+      "created_timestamp": 1798509602,
+      "id": "2137730328710295827",
+      "lang": "es",
+      "likes": 280,
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "quotes": 2,
+      "replies": 17,
+      "replying_to": null,
+      "reposts": 30,
+      "text": "Primera publicación del hilo de prueba https://example.org/hilo",
+      "type": "status",
+      "url": "https://x.com/HadiATG666/status/2137730328710295827",
+      "views": 29841
+    },
+    {
+      "author": {
+        "avatar_url": "https://pbs.twimg.com/profile_images/2103750127634595840/VY8Uo2Cw_200x200.jpg",
+        "id": "1967222194322464768",
+        "name": "黑人牙膏",
+        "screen_name": "HadiATG666",
+        "type": "profile"
+      },
+      "bookmarks": 51,
+      "created_at": "Tue Dec 29 02:01:02 +0000 2026",
+      "created_timestamp": 1798509662,
+      "id": "2137730328710295828",
+      "lang": "es",
+      "likes": 40,
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "quotes": 0,
+      "replies": 2,
+      "replying_to": {
+        "screen_name": "HadiATG666",
+        "status": "2137730328710295827"
+      },
+      "reposts": 3,
+      "text": "Segunda publicación del hilo de prueba",
+      "type": "status",
+      "url": "https://x.com/HadiATG666/status/2137730328710295828",
+      "views": 5000
+    },
+    {
+      "author": {
+        "avatar_url": "https://pbs.twimg.com/profile_images/2103750127634595840/VY8Uo2Cw_200x200.jpg",
+        "id": "1967222194322464768",
+        "name": "黑人牙膏",
+        "screen_name": "HadiATG666",
+        "type": "profile"
+      },
+      "bookmarks": 30,
+      "created_at": "Tue Dec 29 02:02:02 +0000 2026",
+      "created_timestamp": 1798509722,
+      "id": "2137730328710295829",
+      "lang": "es",
+      "likes": 25,
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "quotes": 0,
+      "replies": 1,
+      "replying_to": {
+        "screen_name": "HadiATG666",
+        "status": "2137730328710295828"
+      },
+      "reposts": 1,
+      "text": "Tercera publicación del hilo de prueba",
+      "type": "status",
+      "url": "https://x.com/HadiATG666/status/2137730328710295829",
+      "views": 3200
+    }
+  ]
+}
